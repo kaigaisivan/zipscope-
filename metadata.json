@@ -1,0 +1,6 @@
+{
+  "name": "ZipScope",
+  "description": "Inspect project zip archives with interactive file trees, code search, dependency audits, and AI architecture analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
